@@ -1,0 +1,31 @@
+LAHORE AIR QUALITY EXPLORER — VERIFICATION
+Completed: 31 December 2026
+
+10 automated Python tests passed:
+- Data size / unique timestamps / complete temporal weather join
+- Full-data defaults, reset and KPI values
+- Inclusive date range
+- Season category filter
+- Numeric range filter
+- Multiple AQI categories
+- Literal keyword and combined filters
+- Empty data safety
+- Invalid date interval validation
+- All ten chart renderings for full, filtered and empty datasets
+
+HTTP integration checks passed:
+- Config, frontend HTML/CSS/JS requests
+- Full dataset: 17,544 hours and all ten chart PNGs
+- Winter filter: 4,344 hours; chart images changed
+- Empty filter: zero rows and all ten chart PNGs
+- Filtered CSV download: exactly 24 rows for one date
+- JavaScript syntax checked with Node.js
+- All ten full-data chart images visually inspected in a gallery
+
+Browser end-to-end clicking and responsive layout could not be verified here:
+the local Chromium executable was unavailable. The frontend is responsive CSS
+and the live Python HTTP backend was tested. On your computer, start the app
+and demonstrate the filter controls before sharing or deploying.
+
+The dataset is complete, with no missing/duplicate values; the pipeline checks
+these conditions without inventing issues. The data are historical model estimates.
