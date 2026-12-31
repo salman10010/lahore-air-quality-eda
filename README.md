@@ -27,6 +27,13 @@ python app.py --port 8502
 
 Open the executed analysis notebook in VS Code, JupyterLab, or another notebook viewer. To rerun it in Jupyter, install Jupyter separately (`python -m pip install notebook`), then use `jupyter notebook`.
 
+## Browser edition and video
+
+The `docs/` directory contains a server-free browser edition, built from the same cleaned 2024–2025 data. It offers the six linked controls, ten Canvas-based visualizations, summary statistics and CSV export. The Python/Matplotlib application above remains the reference implementation. The browser edition uses a smoothed binned approximation for the violin-shaped density plot and may differ visually from the Seaborn charts.
+
+- [Technical walkthrough video (MP4)](docs/Lahore_Air_Quality_Dashboard_Demo.mp4)
+- Regenerate the browser data with `python tools/build_web_data.py`.
+
 ## Data provenance and license
 - Primary data: **Open-Meteo Air Quality API**, CAMS Global Atmospheric Composition Forecasts, Lahore grid near 31.50° N, 74.30° E. [Documentation](https://open-meteo.com/en/docs/air-quality-api).
 - Secondary data: **Open-Meteo Historical Weather API**, Lahore grid near 31.53° N, 74.39° E. [Documentation](https://open-meteo.com/en/docs/historical-weather-api).

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lahore Air Quality | Explorer</title><link rel="stylesheet" href="style.css">
+<script defer src="analysis.js"></script>
+<script defer src="dashboard.js"></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><div class="brandmark"><span></span><span></span><span></span></div><div>Lahore<br><small>AIR QUALITY EXPLORER</small></div></div>
+  <div class="sidebar-head"><h2>Filters</h2><button type="button" id="reset" class="reset">Reset all</button></div>
+  <div class="filter"><label>Date range (PKT)</label><div class="dates"><input id="start" type="date" aria-label="Start date"><span>to</span><input id="end" type="date" aria-label="End date"></div></div>
+  <div class="filter"><label for="season">Season</label><select id="season"></select></div>
+  <div class="filter"><label>PM2.5 range (µg/m³)</label><div class="range-vals"><output id="minVal"></output><output id="maxVal"></output></div><label for="pmmin" class="range-label">Minimum</label><input type="range" id="pmmin" aria-label="Minimum PM2.5"><label for="pmmax" class="range-label">Maximum</label><input type="range" id="pmmax" aria-label="Maximum PM2.5"></div>
+  <fieldset class="filter"><legend>US AQI categories</legend><div id="bands" class="bands"></div></fieldset>
+  <div class="filter"><label for="search">Keyword search</label><input type="search" id="search" placeholder="e.g. Friday, Winter, 2024"></div>
+  <div class="filter"><label for="metric">Chart metric</label><select id="metric"></select></div>
+  <div class="sidebar-foot">All filters are linked to every chart and KPI. Time zone: Asia/Karachi.</div>
+</aside>
+<main>
+  <header class="hero">
+    <div><p class="eyebrow">ENVIRONMENT &nbsp; / &nbsp; LAHORE, PAKISTAN</p><h1>Tracking Lahore's air quality</h1><p>Explore historical air pollution, weather relationships, and seasonal patterns across 2024–2025.</p></div>
+    <div class="hero-actions"><span class="data-tag"><i></i> Historical model data</span><a class="video-link" href="Lahore_Air_Quality_Dashboard_Demo.mp4">Watch demo</a><a class="video-link" href="https://github.com/salman10010/lahore-air-quality-eda">Source repository</a><button id="export" type="button" class="download">Download filtered CSV</button></div>
+  </header>
+  <p class="browser-edition">Browser edition · The cleaned data and analysis run on your device. The original Python / Matplotlib implementation is available in the source repository.</p>
+  <div class="status-bar"><span id="status" role="status" aria-live="polite">Loading data…</span><span id="metricLabel"></span></div>
+  <section class="kpis" aria-label="Key performance indicators">
+    <article><label>Hourly records</label><strong id="records">—</strong><small>Filtered observations</small></article>
+    <article><label>Average PM2.5</label><strong id="average_pm25">—</strong><small>µg/m³</small></article>
+    <article><label>Average US AQI</label><strong id="average_aqi">—</strong><small>Index value</small></article>
+    <article><label>Lowest PM2.5</label><strong id="min_pm25">—</strong><small>µg/m³</small></article>
+    <article><label>Highest PM2.5</label><strong id="max_pm25">—</strong><small>µg/m³</small></article>
+  </section>
+  <section><div class="section-head"><div><h2>Pollution overview</h2><p>Composition, distribution, historical trend and seasonal comparisons.</p></div></div>
+    <div class="grid"><figure><img id="pie" alt="Pie chart of AQI category shares"></figure><figure><img id="histogram" alt="Histogram of selected metric"></figure><figure><img id="line" alt="Trend of mean selected metric over time"></figure><figure><img id="bar" alt="Seasonal mean metric bar chart"></figure></div></section>
+  <section><div class="section-head"><div><h2>Relationships and variability</h2><p>Compare dispersion, correlations and seasonal density.</p></div></div>
+    <div class="grid"><figure><img id="scatter" alt="Scatter plot of wind speed versus PM2.5"></figure><figure><img id="box" alt="Box plot of selected metric by season"></figure><figure><img id="heatmap" alt="Pearson correlation matrix"></figure><figure><img id="violin" alt="Violin plot of metric by season"></figure></div></section>
+  <section><div class="section-head"><div><h2>Persistent pollution and coverage</h2><p>Accumulation of selected high-AQI hours and distribution of hourly observations.</p></div><div class="inline-stat"><b id="high_aqi_hours">—</b><span>hours with AQI &gt; 150</span></div></div>
+    <div class="grid"><figure><img id="area" alt="Cumulative high-AQI hours over time"></figure><figure><img id="count" alt="Record counts by weekday"></figure></div></section>
+  <footer><p>Source: <a href="https://open-meteo.com/en/docs/air-quality-api" target="_blank" rel="noopener">Open-Meteo Air Quality</a> / CAMS Global and <a href="https://open-meteo.com/en/docs/historical-weather-api" target="_blank" rel="noopener">Historical Weather API</a> · CC BY 4.0.</p><p>Gridded historical model estimates, not direct ground-station observations or a current AQI alert. Season labels use meteorological three-month groups.</p></footer>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,136 @@
+{
+  "defaults": {
+    "start": "2024-01-01",
+    "end": "2025-12-31",
+    "pm_min": 3.6,
+    "pm_max": 365.1,
+    "season": "All seasons",
+    "bands": [
+      "Good",
+      "Moderate",
+      "Unhealthy for sensitive groups",
+      "Unhealthy",
+      "Very unhealthy",
+      "Hazardous",
+      "Unknown"
+    ],
+    "search": "",
+    "metric": "pm2_5"
+  },
+  "seasons": [
+    "All seasons",
+    "Winter",
+    "Spring",
+    "Summer",
+    "Autumn"
+  ],
+  "bands": [
+    "Good",
+    "Moderate",
+    "Unhealthy for sensitive groups",
+    "Unhealthy",
+    "Very unhealthy",
+    "Hazardous"
+  ],
+  "metrics": [
+    {
+      "id": "pm10",
+      "label": "PM10 (µg/m³)"
+    },
+    {
+      "id": "pm2_5",
+      "label": "PM2.5 (µg/m³)"
+    },
+    {
+      "id": "carbon_monoxide",
+      "label": "CO (µg/m³)"
+    },
+    {
+      "id": "nitrogen_dioxide",
+      "label": "NO₂ (µg/m³)"
+    },
+    {
+      "id": "sulphur_dioxide",
+      "label": "SO₂ (µg/m³)"
+    },
+    {
+      "id": "ozone",
+      "label": "O₃ (µg/m³)"
+    },
+    {
+      "id": "dust",
+      "label": "Dust (µg/m³)"
+    },
+    {
+      "id": "us_aqi",
+      "label": "US AQI"
+    },
+    {
+      "id": "european_aqi",
+      "label": "European AQI"
+    },
+    {
+      "id": "aerosol_optical_depth",
+      "label": "Aerosol optical depth"
+    },
+    {
+      "id": "uv_index",
+      "label": "UV index"
+    },
+    {
+      "id": "temperature_2m",
+      "label": "Temperature (°C)"
+    },
+    {
+      "id": "relative_humidity_2m",
+      "label": "Humidity (%)"
+    },
+    {
+      "id": "dew_point_2m",
+      "label": "Dew point (°C)"
+    },
+    {
+      "id": "precipitation",
+      "label": "Precipitation (mm)"
+    },
+    {
+      "id": "surface_pressure",
+      "label": "Surface pressure (hPa)"
+    },
+    {
+      "id": "wind_speed_10m",
+      "label": "Wind speed (km/h)"
+    },
+    {
+      "id": "wind_direction_10m",
+      "label": "Wind direction (°)"
+    },
+    {
+      "id": "shortwave_radiation",
+      "label": "Solar radiation (W/m²)"
+    }
+  ],
+  "total": 17544,
+  "columns": [
+    "time",
+    "pm10",
+    "pm2_5",
+    "carbon_monoxide",
+    "nitrogen_dioxide",
+    "sulphur_dioxide",
+    "ozone",
+    "dust",
+    "us_aqi",
+    "european_aqi",
+    "aerosol_optical_depth",
+    "uv_index",
+    "temperature_2m",
+    "relative_humidity_2m",
+    "dew_point_2m",
+    "precipitation",
+    "surface_pressure",
+    "wind_speed_10m",
+    "wind_direction_10m",
+    "shortwave_radiation"
+  ]
+}
